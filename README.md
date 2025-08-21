@@ -16,3 +16,29 @@ Meanwhile, the compiled output files will be generated in the `bin` folder by de
 ## Dependency Management
 
 The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+------------------------------------------------------------------------------------------------------------
+
+Para compilar o projeto:
+javac -cp "lib\mysql-connector-j-9.4.0.jar" -d bin src\*.java 
+
+Para rodar o projeto: 
+java -cp "bin;lib\mysql-connector-j-9.4.0.jar" Main
+
+------------------------------------------------------------------------------------------------------------
+
+--Código da database: 
+CREATE DATABASE loja;
+USE loja;
+
+CREATE TABLE produtos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(50),
+    preco DECIMAL(10,2)
+);
+
+CREATE TABLE categorias (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(50),
+    ativo BOOLEAN
+);
